@@ -4,7 +4,7 @@ Repositorio de apoyo para entrevistas técnicas a futuros/as interns. Contiene u
 
 ## Temática
 
-Un **archivo de personajes históricos de la izquierda política**: pensadoras, líderes sindicales, revolucionarios, poetas… El ejercicio: construir la página del archivo en `/character` — una card por personaje del JSON, con enlace a su página de detalle y filtrado a partir de la información disponible (corriente ideológica, país, época…).
+Un **archivo de personajes históricos de la izquierda política**: pensadoras, líderes sindicales, revolucionarios, poetas… El ejercicio: construir la página del archivo en `/archive` — una card por personaje del JSON, con enlace a su página de detalle y filtrado a partir de la información disponible (corriente ideológica, país, época…).
 
 ## Qué se evalúa
 
@@ -18,7 +18,7 @@ No buscamos que el/la candidato/a memorice APIs, sino observar:
 ## Rutas
 
 - `/` — portada: presentación del repo y enunciado del ejercicio.
-- `/character` — **no existe: es la página que construye el/la candidato/a durante el ejercicio.**
+- `/archive` — **no existe: es la página que construye el/la candidato/a durante el ejercicio.**
 - `/character/[id]` — ficha de cada personaje (ruta dinámica, prerenderizada con `generateStaticParams`); sirve de referencia de estilo.
 - `/credits` — créditos, con formato de ficha del archivo.
 
@@ -38,7 +38,7 @@ lib/characters.ts        # Tipos y helpers de acceso a los datos
 public/                  # SVG usados como máscaras de color e iconos
 ```
 
-> Nota: existe una implementación de referencia de `/character` guardada en un stash de git (`git stash list`), por si el/la entrevistador/a quiere compararla o restaurarla tras la entrevista.
+> Nota: existe una implementación de referencia de `/archive` guardada en un stash de git (`git stash list`), por si el/la entrevistador/a quiere compararla o restaurarla tras la entrevista.
 
 ## Identidad visual
 

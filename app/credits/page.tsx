@@ -100,7 +100,7 @@ export default function CreditsPage() {
             </span>
           </Link>
           <Link
-            href="/character"
+            href="/archive"
             className="group flex flex-col items-end gap-1 py-5 pl-4 text-right transition-colors hover:bg-papel-hueso"
           >
             <span className="font-doc text-xs uppercase tracking-widest text-rojo-oscuro">

@@ -24,7 +24,7 @@ export default function Home() {
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
-              href="/character"
+              href="/archive"
               className="border-2 border-papel bg-papel px-6 py-3 font-doc text-sm uppercase tracking-widest text-rojo transition-colors hover:bg-transparent hover:text-papel"
             >
               Consultar el archivo ({characters.length} fichas)
@@ -73,7 +73,7 @@ export default function Home() {
             <p className="text-lg leading-8">
               Construye la página del archivo en la ruta{" "}
               <code className="bg-tinta/10 px-1.5 py-0.5 font-doc text-base">
-                /character
+                /archive
               </code>
               : un índice con una card por cada personaje de{" "}
               <code className="bg-tinta/10 px-1.5 py-0.5 font-doc text-base">
