@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# leftist-interview — «A leftist tale»
 
-## Getting Started
+Repositorio de apoyo para entrevistas técnicas a futuros/as interns. Contiene un proyecto [Next.js](https://nextjs.org) mínimo (App Router, TypeScript, Tailwind CSS) sobre el que el/la candidato/a realiza un ejercicio guiado durante la entrevista.
 
-First, run the development server:
+## Temática
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Un **archivo de personajes históricos de la izquierda política**: pensadoras, líderes sindicales, revolucionarios, poetas… El ejercicio: construir la página del archivo en `/character` — una card por personaje del JSON, con enlace a su página de detalle y filtrado a partir de la información disponible (corriente ideológica, país, época…).
+
+## Qué se evalúa
+
+No buscamos que el/la candidato/a memorice APIs, sino observar:
+
+- Si reconoce la estructura de un proyecto Next.js y se orienta en ella.
+- Qué decisiones toma y cómo usa la IA como herramienta de trabajo.
+- Qué prompts escribe y cómo evalúa después el código generado.
+- Cómo explica y defiende lo que ha construido.
+
+## Rutas
+
+- `/` — portada: presentación del repo y enunciado del ejercicio.
+- `/character` — **no existe: es la página que construye el/la candidato/a durante el ejercicio.**
+- `/character/[id]` — ficha de cada personaje (ruta dinámica, prerenderizada con `generateStaticParams`); sirve de referencia de estilo.
+- `/credits` — créditos, con formato de ficha del archivo.
+
+## Estructura relevante
+
+```
+app/
+  layout.tsx             # Layout raíz: fuentes, metadata, nav y footer
+  page.tsx               # Portada: presentación del repo y del ejercicio
+  globals.css            # Tokens de la identidad visual (Tailwind CSS v4)
+  character/[id]/page.tsx# Ficha dinámica de personaje
+  credits/page.tsx       # Créditos
+components/site-nav.tsx  # Navegación principal (client component)
+components/dato.tsx      # Par etiqueta/valor de las fichas
+lib/leftist_characters.json  # Datos de los 46 personajes
+lib/characters.ts        # Tipos y helpers de acceso a los datos
+public/                  # SVG usados como máscaras de color e iconos
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+> Nota: existe una implementación de referencia de `/character` guardada en un stash de git (`git stash list`), por si el/la entrevistador/a quiere compararla o restaurarla tras la entrevista.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Identidad visual
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Estética de «archivo agitprop»: papel de cartel (`#f3ebdb`), rojo bandera (`#c0122c`), tinta y oro. Tipografías: Archivo Black (display), Spectral (cuerpo) y Courier Prime (metadatos de expediente). Los SVG negros de `public/` se tiñen vía `mask-image` + `currentColor`.
 
-## Learn More
+## Puesta en marcha
 
-To learn more about Next.js, take a look at the following resources:
+Requiere Node.js. Instala dependencias y arranca el servidor de desarrollo:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm install
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Abre [http://localhost:3000](http://localhost:3000) en el navegador. La página se recarga automáticamente al editar los archivos.
 
-## Deploy on Vercel
+Otros scripts disponibles:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build   # Compilación de producción
+npm run start   # Servir la compilación de producción
+```

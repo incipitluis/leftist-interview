@@ -1,68 +1,102 @@
-import Image from "next/image";
+import Link from "next/link";
+import { characters } from "@/lib/characters";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <div className="flex flex-1 flex-col">
+      {/* Cartel de portada */}
+      <section className="relative overflow-hidden bg-rojo text-papel">
+        <span
+          aria-hidden
+          className="icono icono-bandera pointer-events-none absolute -right-10 bottom-0 h-[115%] w-[300px] text-rojo-oscuro opacity-60 sm:right-6"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+        <div className="relative mx-auto w-full max-w-5xl px-6 pb-14 pt-16">
+          <p className="font-doc text-xs uppercase tracking-[0.25em] text-oro">
+            leftist-interview · ejercicio de entrevista
           </p>
+          <h1 className="mt-5 max-w-3xl font-display text-5xl uppercase leading-[0.95] tracking-tight sm:text-7xl">
+            A leftist tale
+          </h1>
+          <p className="mt-6 max-w-xl text-xl leading-9">
+            Un archivo de personajes históricos de la izquierda política —
+            pensadoras, líderes sindicales, revolucionarios — que sirve de base
+            para un ejercicio práctico de entrevista sobre Next.js.
+          </p>
+          <div className="mt-8 flex flex-wrap gap-4">
+            <Link
+              href="/character"
+              className="border-2 border-papel bg-papel px-6 py-3 font-doc text-sm uppercase tracking-widest text-rojo transition-colors hover:bg-transparent hover:text-papel"
+            >
+              Consultar el archivo ({characters.length} fichas)
+            </Link>
+            <Link
+              href="/credits"
+              className="border-2 border-papel/70 px-6 py-3 font-doc text-sm uppercase tracking-widest transition-colors hover:bg-rojo-oscuro"
+            >
+              Créditos
+            </Link>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+      </section>
+      <div aria-hidden className="h-8 w-full bg-rojo [clip-path:polygon(0_0,100%_0,0_100%)]" />
+
+      <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col gap-14 px-6 pb-16 pt-8">
+        <section className="grid gap-8 md:grid-cols-[5fr_7fr]">
+          <h2 className="font-display text-2xl uppercase leading-tight sm:text-3xl">
+            Qué evaluamos
+          </h2>
+          <ul className="flex flex-col gap-4 text-lg leading-8">
+            {[
+              "Cómo te orientas en la estructura de un proyecto Next.js.",
+              "Qué decisiones tomas y cómo usas la IA para tomarlas.",
+              "Los prompts que escribes y cómo evalúas el código resultante.",
+              "Cómo explicas y defiendes lo que has construido.",
+            ].map((punto) => (
+              <li key={punto} className="flex gap-3 border-b border-tinta/20 pb-4">
+                <span aria-hidden className="text-rojo">
+                  ★
+                </span>
+                {punto}
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="grid gap-8 md:grid-cols-[5fr_7fr]">
+          <h2 className="font-display text-2xl uppercase leading-tight sm:text-3xl">
+            El ejercicio
+          </h2>
+          <div className="relative border-4 border-tinta bg-papel-hueso p-7 sm:p-9">
+            <p className="absolute -top-4 left-6 bg-rojo px-3 py-1 font-doc text-xs uppercase tracking-[0.25em] text-papel">
+              Enunciado
+            </p>
+            <p className="text-lg leading-8">
+              Construye la página del archivo en la ruta{" "}
+              <code className="bg-tinta/10 px-1.5 py-0.5 font-doc text-base">
+                /character
+              </code>
+              : un índice con una card por cada personaje de{" "}
+              <code className="bg-tinta/10 px-1.5 py-0.5 font-doc text-base">
+                lib/leftist_characters.json
+              </code>
+              .
+            </p>
+            <ul className="mt-4 flex flex-col gap-3 text-lg leading-8">
+              {[
+                "Cada card debe enlazar a la página de detalle del personaje (/character/[id]).",
+                "El archivo debe poder filtrarse a partir de la información disponible en el JSON (corriente ideológica, país, época…).",
+                "La página de detalle ya existe: úsala como referencia de estilo.",
+              ].map((punto) => (
+                <li key={punto} className="flex gap-3">
+                  <span aria-hidden className="text-rojo">
+                    ★
+                  </span>
+                  {punto}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
       </main>
     </div>
   );

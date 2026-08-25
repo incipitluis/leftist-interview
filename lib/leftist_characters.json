@@ -1,0 +1,784 @@
+[
+  {
+    "id": 1,
+    "nombre": "Karl Marx",
+    "nacionalidad": "Alemania (Reino de Prusia)",
+    "ciudad_nacimiento": "Tréveris",
+    "pais_nacimiento": "Alemania",
+    "anio_nacimiento": 1818,
+    "anio_fallecimiento": 1883,
+    "corriente_ideologica": ["Comunismo", "Marxismo"],
+    "partidos": ["Liga de los Comunistas", "Asociación Internacional de los Trabajadores"],
+    "evento_destacado": {
+      "titulo": "Publicación del Manifiesto Comunista",
+      "anio": 1848,
+      "tipo": "Publicación",
+      "descripcion": "Escrito junto a Friedrich Engels por encargo de la Liga de los Comunistas; se convierte en el texto fundacional del movimiento comunista moderno."
+    }
+  },
+  {
+    "id": 2,
+    "nombre": "Friedrich Engels",
+    "nacionalidad": "Alemania (Reino de Prusia)",
+    "ciudad_nacimiento": "Barmen (Wuppertal)",
+    "pais_nacimiento": "Alemania",
+    "anio_nacimiento": 1820,
+    "anio_fallecimiento": 1895,
+    "corriente_ideologica": ["Comunismo", "Marxismo"],
+    "partidos": ["Liga de los Comunistas", "Partido Socialdemócrata de Alemania (SPD)"],
+    "evento_destacado": {
+      "titulo": "Publicación de 'La situación de la clase obrera en Inglaterra'",
+      "anio": 1845,
+      "tipo": "Publicación",
+      "descripcion": "Estudio pionero sobre las condiciones de vida del proletariado industrial en Mánchester, base empírica del socialismo científico."
+    }
+  },
+  {
+    "id": 3,
+    "nombre": "Ferdinand Lassalle",
+    "nacionalidad": "Alemania (Reino de Prusia)",
+    "ciudad_nacimiento": "Breslavia (hoy Wrocław)",
+    "pais_nacimiento": "Polonia",
+    "anio_nacimiento": 1825,
+    "anio_fallecimiento": 1864,
+    "corriente_ideologica": ["Socialismo de Estado", "Socialismo reformista"],
+    "partidos": ["Asociación General de Trabajadores Alemanes (ADAV)"],
+    "evento_destacado": {
+      "titulo": "Fundación de la Asociación General de Trabajadores Alemanes (ADAV)",
+      "anio": 1863,
+      "tipo": "Fundación de partido",
+      "descripcion": "Primer partido obrero de masas de Alemania y antecedente directo del SPD."
+    }
+  },
+  {
+    "id": 4,
+    "nombre": "August Bebel",
+    "nacionalidad": "Alemania",
+    "ciudad_nacimiento": "Deutz (Colonia)",
+    "pais_nacimiento": "Alemania",
+    "anio_nacimiento": 1840,
+    "anio_fallecimiento": 1913,
+    "corriente_ideologica": ["Socialdemocracia", "Marxismo"],
+    "partidos": ["Partido Obrero Socialdemócrata (SDAP)", "Partido Socialdemócrata de Alemania (SPD)"],
+    "evento_destacado": {
+      "titulo": "Congreso de Eisenach y fundación del SDAP",
+      "anio": 1869,
+      "tipo": "Fundación de partido",
+      "descripcion": "Junto a Wilhelm Liebknecht funda el partido marxista que en 1875 se fusionaría con la ADAV para dar lugar al SPD."
+    }
+  },
+  {
+    "id": 5,
+    "nombre": "Eduard Bernstein",
+    "nacionalidad": "Alemania",
+    "ciudad_nacimiento": "Berlín",
+    "pais_nacimiento": "Alemania",
+    "anio_nacimiento": 1850,
+    "anio_fallecimiento": 1932,
+    "corriente_ideologica": ["Revisionismo", "Socialdemocracia"],
+    "partidos": ["Partido Socialdemócrata de Alemania (SPD)", "Partido Socialdemócrata Independiente (USPD)"],
+    "evento_destacado": {
+      "titulo": "Publicación de 'Las premisas del socialismo y las tareas de la socialdemocracia'",
+      "anio": 1899,
+      "tipo": "Publicación",
+      "descripcion": "Obra que abre la 'polémica revisionista' al defender la vía reformista frente a la revolución, enfrentándose a Kautsky y Luxemburgo."
+    }
+  },
+  {
+    "id": 6,
+    "nombre": "Rosa Luxemburgo",
+    "nacionalidad": "Polonia / Alemania",
+    "ciudad_nacimiento": "Zamość",
+    "pais_nacimiento": "Polonia",
+    "anio_nacimiento": 1871,
+    "anio_fallecimiento": 1919,
+    "corriente_ideologica": ["Marxismo", "Comunismo de consejos", "Luxemburguismo"],
+    "partidos": ["SPD", "USPD", "Liga Espartaquista", "Partido Comunista de Alemania (KPD)"],
+    "evento_destacado": {
+      "titulo": "Fundación del Partido Comunista de Alemania (KPD)",
+      "anio": 1919,
+      "tipo": "Fundación de partido",
+      "descripcion": "Transforma la Liga Espartaquista en el KPD semanas antes de ser asesinada durante la represión del levantamiento espartaquista."
+    }
+  },
+  {
+    "id": 7,
+    "nombre": "Karl Liebknecht",
+    "nacionalidad": "Alemania",
+    "ciudad_nacimiento": "Leipzig",
+    "pais_nacimiento": "Alemania",
+    "anio_nacimiento": 1871,
+    "anio_fallecimiento": 1919,
+    "corriente_ideologica": ["Marxismo", "Antimilitarismo"],
+    "partidos": ["SPD", "USPD", "Liga Espartaquista", "Partido Comunista de Alemania (KPD)"],
+    "evento_destacado": {
+      "titulo": "Levantamiento espartaquista de Berlín",
+      "anio": 1919,
+      "tipo": "Revolución",
+      "descripcion": "Insurrección obrera contra el gobierno socialdemócrata de Ebert; fue aplastada por los Freikorps y Liebknecht asesinado."
+    }
+  },
+  {
+    "id": 8,
+    "nombre": "Clara Zetkin",
+    "nacionalidad": "Alemania",
+    "ciudad_nacimiento": "Wiederau (Sajonia)",
+    "pais_nacimiento": "Alemania",
+    "anio_nacimiento": 1857,
+    "anio_fallecimiento": 1933,
+    "corriente_ideologica": ["Marxismo", "Feminismo socialista"],
+    "partidos": ["SPD", "USPD", "Partido Comunista de Alemania (KPD)"],
+    "evento_destacado": {
+      "titulo": "Propuesta del Día Internacional de la Mujer Trabajadora",
+      "anio": 1910,
+      "tipo": "Congreso",
+      "descripcion": "En la II Conferencia Internacional de Mujeres Socialistas de Copenhague impulsa la creación de una jornada internacional de lucha de las mujeres."
+    }
+  },
+  {
+    "id": 9,
+    "nombre": "Jean Jaurès",
+    "nacionalidad": "Francia",
+    "ciudad_nacimiento": "Castres",
+    "pais_nacimiento": "Francia",
+    "anio_nacimiento": 1859,
+    "anio_fallecimiento": 1914,
+    "corriente_ideologica": ["Socialismo democrático", "Pacifismo"],
+    "partidos": ["Sección Francesa de la Internacional Obrera (SFIO)"],
+    "evento_destacado": {
+      "titulo": "Fundación del diario L'Humanité",
+      "anio": 1904,
+      "tipo": "Publicación",
+      "descripcion": "Crea el periódico que se convertiría en el principal órgano de prensa de la izquierda francesa. Fue asesinado en 1914 por su oposición a la guerra."
+    }
+  },
+  {
+    "id": 10,
+    "nombre": "Willy Brandt",
+    "nacionalidad": "Alemania",
+    "ciudad_nacimiento": "Lübeck",
+    "pais_nacimiento": "Alemania",
+    "anio_nacimiento": 1913,
+    "anio_fallecimiento": 1992,
+    "corriente_ideologica": ["Socialdemocracia"],
+    "partidos": ["Partido Socialdemócrata de Alemania (SPD)", "Internacional Socialista"],
+    "evento_destacado": {
+      "titulo": "Kniefall de Varsovia y política de la Ostpolitik",
+      "anio": 1970,
+      "tipo": "Acto de gobierno",
+      "descripcion": "Como canciller se arrodilla ante el monumento del gueto de Varsovia; su política de distensión con el Este le valió el Nobel de la Paz en 1971."
+    }
+  },
+  {
+    "id": 11,
+    "nombre": "Olof Palme",
+    "nacionalidad": "Suecia",
+    "ciudad_nacimiento": "Estocolmo",
+    "pais_nacimiento": "Suecia",
+    "anio_nacimiento": 1927,
+    "anio_fallecimiento": 1986,
+    "corriente_ideologica": ["Socialdemocracia"],
+    "partidos": ["Partido Socialdemócrata Sueco (SAP)"],
+    "evento_destacado": {
+      "titulo": "Manifestación contra la guerra de Vietnam junto al embajador norvietnamita",
+      "anio": 1968,
+      "tipo": "Protesta",
+      "descripcion": "Su denuncia pública de los bombardeos estadounidenses provocó una crisis diplomática con EE. UU. Fue asesinado en Estocolmo en 1986."
+    }
+  },
+  {
+    "id": 12,
+    "nombre": "Clement Attlee",
+    "nacionalidad": "Reino Unido",
+    "ciudad_nacimiento": "Putney (Londres)",
+    "pais_nacimiento": "Reino Unido",
+    "anio_nacimiento": 1883,
+    "anio_fallecimiento": 1967,
+    "corriente_ideologica": ["Socialismo democrático", "Laborismo"],
+    "partidos": ["Partido Laborista"],
+    "evento_destacado": {
+      "titulo": "Creación del Estado del bienestar británico y del NHS",
+      "anio": 1948,
+      "tipo": "Acto de gobierno",
+      "descripcion": "Su gobierno nacionalizó sectores estratégicos y creó el Servicio Nacional de Salud gratuito y universal."
+    }
+  },
+  {
+    "id": 13,
+    "nombre": "Aneurin Bevan",
+    "nacionalidad": "Reino Unido (Gales)",
+    "ciudad_nacimiento": "Tredegar",
+    "pais_nacimiento": "Reino Unido",
+    "anio_nacimiento": 1897,
+    "anio_fallecimiento": 1960,
+    "corriente_ideologica": ["Socialismo democrático", "Laborismo de izquierda"],
+    "partidos": ["Partido Laborista"],
+    "evento_destacado": {
+      "titulo": "Fundación del National Health Service (NHS)",
+      "anio": 1948,
+      "tipo": "Acto de gobierno",
+      "descripcion": "Como ministro de Sanidad diseña y pone en marcha la sanidad pública universal británica."
+    }
+  },
+  {
+    "id": 14,
+    "nombre": "Robert Owen",
+    "nacionalidad": "Reino Unido (Gales)",
+    "ciudad_nacimiento": "Newtown",
+    "pais_nacimiento": "Reino Unido",
+    "anio_nacimiento": 1771,
+    "anio_fallecimiento": 1858,
+    "corriente_ideologica": ["Socialismo utópico", "Cooperativismo"],
+    "partidos": ["Grand National Consolidated Trades Union (GNCTU)"],
+    "evento_destacado": {
+      "titulo": "Fundación de la comuna de New Harmony",
+      "anio": 1825,
+      "tipo": "Experimento social",
+      "descripcion": "Crea en Indiana una comunidad igualitaria basada en la propiedad común, tras su experiencia reformista en la fábrica de New Lanark."
+    }
+  },
+  {
+    "id": 15,
+    "nombre": "Pierre-Joseph Proudhon",
+    "nacionalidad": "Francia",
+    "ciudad_nacimiento": "Besanzón",
+    "pais_nacimiento": "Francia",
+    "anio_nacimiento": 1809,
+    "anio_fallecimiento": 1865,
+    "corriente_ideologica": ["Anarquismo", "Mutualismo"],
+    "partidos": ["Sin partido (diputado de la Asamblea Constituyente de 1848)"],
+    "evento_destacado": {
+      "titulo": "Publicación de '¿Qué es la propiedad?'",
+      "anio": 1840,
+      "tipo": "Publicación",
+      "descripcion": "Popularizó la fórmula 'la propiedad es un robo' y fue el primero en autodenominarse anarquista."
+    }
+  },
+  {
+    "id": 16,
+    "nombre": "Mijaíl Bakunin",
+    "nacionalidad": "Rusia (Imperio Ruso)",
+    "ciudad_nacimiento": "Priamújino (Tver)",
+    "pais_nacimiento": "Rusia",
+    "anio_nacimiento": 1814,
+    "anio_fallecimiento": 1876,
+    "corriente_ideologica": ["Anarquismo colectivista"],
+    "partidos": ["Alianza Internacional de la Democracia Socialista", "Asociación Internacional de los Trabajadores"],
+    "evento_destacado": {
+      "titulo": "Ruptura con Marx y escisión de la Primera Internacional",
+      "anio": 1872,
+      "tipo": "Congreso",
+      "descripcion": "Su expulsión en el Congreso de La Haya consuma la división entre corrientes marxista y anarquista del movimiento obrero."
+    }
+  },
+  {
+    "id": 17,
+    "nombre": "Piotr Kropotkin",
+    "nacionalidad": "Rusia (Imperio Ruso)",
+    "ciudad_nacimiento": "Moscú",
+    "pais_nacimiento": "Rusia",
+    "anio_nacimiento": 1842,
+    "anio_fallecimiento": 1921,
+    "corriente_ideologica": ["Anarcocomunismo"],
+    "partidos": ["Federación del Jura", "Movimiento anarquista internacional"],
+    "evento_destacado": {
+      "titulo": "Publicación de 'La conquista del pan'",
+      "anio": 1892,
+      "tipo": "Publicación",
+      "descripcion": "Expone un modelo de sociedad anarcocomunista basado en el apoyo mutuo y la distribución según las necesidades."
+    }
+  },
+  {
+    "id": 18,
+    "nombre": "Louise Michel",
+    "nacionalidad": "Francia",
+    "ciudad_nacimiento": "Vroncourt-la-Côte",
+    "pais_nacimiento": "Francia",
+    "anio_nacimiento": 1830,
+    "anio_fallecimiento": 1905,
+    "corriente_ideologica": ["Anarquismo", "Feminismo"],
+    "partidos": ["Movimiento anarquista francés", "Comuna de París"],
+    "evento_destacado": {
+      "titulo": "Comuna de París",
+      "anio": 1871,
+      "tipo": "Revolución",
+      "descripcion": "Combatió en las barricadas del gobierno revolucionario parisino; fue deportada a Nueva Caledonia tras la Semana Sangrienta."
+    }
+  },
+  {
+    "id": 19,
+    "nombre": "Vladímir Ilich Lenin",
+    "nacionalidad": "Rusia / Unión Soviética",
+    "ciudad_nacimiento": "Simbirsk (hoy Uliánovsk)",
+    "pais_nacimiento": "Rusia",
+    "anio_nacimiento": 1870,
+    "anio_fallecimiento": 1924,
+    "corriente_ideologica": ["Marxismo-leninismo", "Comunismo"],
+    "partidos": ["POSDR (bolcheviques)", "Partido Comunista de la Unión Soviética", "Internacional Comunista"],
+    "evento_destacado": {
+      "titulo": "Revolución de Octubre",
+      "anio": 1917,
+      "tipo": "Revolución",
+      "descripcion": "Dirige la toma del poder bolchevique en Petrogrado y la creación del primer Estado socialista de la historia."
+    }
+  },
+  {
+    "id": 20,
+    "nombre": "León Trotski",
+    "nacionalidad": "Rusia / Unión Soviética",
+    "ciudad_nacimiento": "Yanovka (hoy Bereslavka, Ucrania)",
+    "pais_nacimiento": "Ucrania",
+    "anio_nacimiento": 1879,
+    "anio_fallecimiento": 1940,
+    "corriente_ideologica": ["Trotskismo", "Marxismo", "Revolución permanente"],
+    "partidos": ["POSDR (bolcheviques)", "Oposición de Izquierda", "Cuarta Internacional"],
+    "evento_destacado": {
+      "titulo": "Fundación de la Cuarta Internacional",
+      "anio": 1938,
+      "tipo": "Fundación de organización",
+      "descripcion": "Crea en el exilio una internacional alternativa a la Komintern estalinista. Fue asesinado en Coyoacán (México) en 1940."
+    }
+  },
+  {
+    "id": 21,
+    "nombre": "Aleksandra Kollontái",
+    "nacionalidad": "Rusia / Unión Soviética",
+    "ciudad_nacimiento": "San Petersburgo",
+    "pais_nacimiento": "Rusia",
+    "anio_nacimiento": 1872,
+    "anio_fallecimiento": 1952,
+    "corriente_ideologica": ["Marxismo", "Feminismo socialista"],
+    "partidos": ["POSDR (bolcheviques)", "Partido Comunista de la Unión Soviética", "Oposición Obrera"],
+    "evento_destacado": {
+      "titulo": "Nombramiento como Comisaria del Pueblo de Asistencia Social",
+      "anio": 1917,
+      "tipo": "Acto de gobierno",
+      "descripcion": "Primera mujer del mundo en formar parte de un gobierno; impulsó el divorcio, el aborto legal y la maternidad protegida."
+    }
+  },
+  {
+    "id": 22,
+    "nombre": "Antonio Gramsci",
+    "nacionalidad": "Italia",
+    "ciudad_nacimiento": "Ales (Cerdeña)",
+    "pais_nacimiento": "Italia",
+    "anio_nacimiento": 1891,
+    "anio_fallecimiento": 1937,
+    "corriente_ideologica": ["Marxismo", "Comunismo", "Hegemonía cultural"],
+    "partidos": ["Partido Socialista Italiano (PSI)", "Partido Comunista de Italia (PCd'I)"],
+    "evento_destacado": {
+      "titulo": "Fundación del Partido Comunista de Italia en Livorno",
+      "anio": 1921,
+      "tipo": "Fundación de partido",
+      "descripcion": "Escisión del PSI que da origen al PCI. Encarcelado por el fascismo en 1926, escribió allí los 'Cuadernos de la cárcel'."
+    }
+  },
+  {
+    "id": 23,
+    "nombre": "Josip Broz 'Tito'",
+    "nacionalidad": "Yugoslavia (Croacia)",
+    "ciudad_nacimiento": "Kumrovec",
+    "pais_nacimiento": "Croacia",
+    "anio_nacimiento": 1892,
+    "anio_fallecimiento": 1980,
+    "corriente_ideologica": ["Comunismo", "Titoísmo", "Autogestión obrera"],
+    "partidos": ["Liga de los Comunistas de Yugoslavia"],
+    "evento_destacado": {
+      "titulo": "Fundación del Movimiento de Países No Alineados",
+      "anio": 1961,
+      "tipo": "Fundación de organización",
+      "descripcion": "Impulsa en Belgrado, junto a Nehru y Nasser, un bloque independiente de EE. UU. y la URSS, tras haber liderado la resistencia partisana en 1941-1945."
+    }
+  },
+  {
+    "id": 24,
+    "nombre": "Pablo Iglesias Posse",
+    "nacionalidad": "España",
+    "ciudad_nacimiento": "Ferrol",
+    "pais_nacimiento": "España",
+    "anio_nacimiento": 1850,
+    "anio_fallecimiento": 1925,
+    "corriente_ideologica": ["Socialismo", "Marxismo"],
+    "partidos": ["Partido Socialista Obrero Español (PSOE)", "Unión General de Trabajadores (UGT)"],
+    "evento_destacado": {
+      "titulo": "Fundación del PSOE",
+      "anio": 1879,
+      "tipo": "Fundación de partido",
+      "descripcion": "Funda clandestinamente en Madrid el partido socialista español y, en 1888, la UGT."
+    }
+  },
+  {
+    "id": 25,
+    "nombre": "Francisco Largo Caballero",
+    "nacionalidad": "España",
+    "ciudad_nacimiento": "Madrid",
+    "pais_nacimiento": "España",
+    "anio_nacimiento": 1869,
+    "anio_fallecimiento": 1946,
+    "corriente_ideologica": ["Socialismo", "Sindicalismo revolucionario"],
+    "partidos": ["Partido Socialista Obrero Español (PSOE)", "Unión General de Trabajadores (UGT)"],
+    "evento_destacado": {
+      "titulo": "Presidencia del Gobierno de la Segunda República",
+      "anio": 1936,
+      "tipo": "Guerra",
+      "descripcion": "Encabeza el gobierno de unidad antifascista durante la Guerra Civil española, integrando por primera vez a ministros anarquistas."
+    }
+  },
+  {
+    "id": 26,
+    "nombre": "Dolores Ibárruri 'La Pasionaria'",
+    "nacionalidad": "España",
+    "ciudad_nacimiento": "Gallarta (Vizcaya)",
+    "pais_nacimiento": "España",
+    "anio_nacimiento": 1895,
+    "anio_fallecimiento": 1989,
+    "corriente_ideologica": ["Comunismo", "Antifascismo"],
+    "partidos": ["Partido Comunista de España (PCE)"],
+    "evento_destacado": {
+      "titulo": "Discurso '¡No pasarán!' en defensa de Madrid",
+      "anio": 1936,
+      "tipo": "Discurso",
+      "descripcion": "Su alocución radiofónica al inicio de la Guerra Civil convirtió la consigna en símbolo mundial de la resistencia antifascista."
+    }
+  },
+  {
+    "id": 27,
+    "nombre": "Buenaventura Durruti",
+    "nacionalidad": "España",
+    "ciudad_nacimiento": "León",
+    "pais_nacimiento": "España",
+    "anio_nacimiento": 1896,
+    "anio_fallecimiento": 1936,
+    "corriente_ideologica": ["Anarcosindicalismo", "Anarcocomunismo"],
+    "partidos": ["Confederación Nacional del Trabajo (CNT)", "Federación Anarquista Ibérica (FAI)"],
+    "evento_destacado": {
+      "titulo": "Creación de la Columna Durruti",
+      "anio": 1936,
+      "tipo": "Guerra",
+      "descripcion": "Organiza la milicia anarquista que marcha de Barcelona al frente de Aragón; murió en la defensa de Madrid en noviembre de 1936."
+    }
+  },
+  {
+    "id": 28,
+    "nombre": "Federica Montseny",
+    "nacionalidad": "España",
+    "ciudad_nacimiento": "Madrid",
+    "pais_nacimiento": "España",
+    "anio_nacimiento": 1905,
+    "anio_fallecimiento": 1994,
+    "corriente_ideologica": ["Anarquismo", "Feminismo libertario"],
+    "partidos": ["Confederación Nacional del Trabajo (CNT)", "Federación Anarquista Ibérica (FAI)"],
+    "evento_destacado": {
+      "titulo": "Nombramiento como ministra de Sanidad y Asistencia Social",
+      "anio": 1936,
+      "tipo": "Acto de gobierno",
+      "descripcion": "Primera mujer ministra en España y una de las primeras de Europa occidental, en el gobierno de Largo Caballero."
+    }
+  },
+  {
+    "id": 29,
+    "nombre": "Emma Goldman",
+    "nacionalidad": "Lituania / Estados Unidos",
+    "ciudad_nacimiento": "Kaunas",
+    "pais_nacimiento": "Lituania",
+    "anio_nacimiento": 1869,
+    "anio_fallecimiento": 1940,
+    "corriente_ideologica": ["Anarquismo", "Feminismo"],
+    "partidos": ["Movimiento anarquista estadounidense"],
+    "evento_destacado": {
+      "titulo": "Fundación de la revista Mother Earth",
+      "anio": 1906,
+      "tipo": "Publicación",
+      "descripcion": "Principal órgano del anarquismo en EE. UU.; Goldman fue deportada a Rusia en 1919 durante el 'Susto Rojo'."
+    }
+  },
+  {
+    "id": 30,
+    "nombre": "Eugene V. Debs",
+    "nacionalidad": "Estados Unidos",
+    "ciudad_nacimiento": "Terre Haute (Indiana)",
+    "pais_nacimiento": "Estados Unidos",
+    "anio_nacimiento": 1855,
+    "anio_fallecimiento": 1926,
+    "corriente_ideologica": ["Socialismo democrático", "Sindicalismo"],
+    "partidos": ["Partido Socialista de América", "Industrial Workers of the World (IWW)"],
+    "evento_destacado": {
+      "titulo": "Huelga Pullman",
+      "anio": 1894,
+      "tipo": "Huelga",
+      "descripcion": "Lidera el paro ferroviario reprimido por el ejército federal; su encarcelamiento lo convirtió al socialismo. Fue cinco veces candidato presidencial."
+    }
+  },
+  {
+    "id": 31,
+    "nombre": "W. E. B. Du Bois",
+    "nacionalidad": "Estados Unidos",
+    "ciudad_nacimiento": "Great Barrington (Massachusetts)",
+    "pais_nacimiento": "Estados Unidos",
+    "anio_nacimiento": 1868,
+    "anio_fallecimiento": 1963,
+    "corriente_ideologica": ["Socialismo", "Panafricanismo", "Comunismo"],
+    "partidos": ["NAACP", "Partido Comunista de EE. UU. (CPUSA)"],
+    "evento_destacado": {
+      "titulo": "Publicación de 'Las almas del pueblo negro'",
+      "anio": 1903,
+      "tipo": "Publicación",
+      "descripcion": "Obra fundacional del pensamiento afroamericano; organizó además el Congreso Panafricano de 1919 y se afilió al CPUSA en 1961."
+    }
+  },
+  {
+    "id": 32,
+    "nombre": "Angela Davis",
+    "nacionalidad": "Estados Unidos",
+    "ciudad_nacimiento": "Birmingham (Alabama)",
+    "pais_nacimiento": "Estados Unidos",
+    "anio_nacimiento": 1944,
+    "anio_fallecimiento": null,
+    "corriente_ideologica": ["Marxismo", "Feminismo negro", "Abolicionismo penal"],
+    "partidos": ["Partido Comunista de EE. UU. (CPUSA)", "Black Panther Party (colaboradora)"],
+    "evento_destacado": {
+      "titulo": "Juicio y absolución en el caso Soledad Brothers",
+      "anio": 1972,
+      "tipo": "Juicio",
+      "descripcion": "Su detención desató la campaña internacional 'Free Angela'; fue absuelta de todos los cargos en junio de 1972."
+    }
+  },
+  {
+    "id": 33,
+    "nombre": "Emiliano Zapata",
+    "nacionalidad": "México",
+    "ciudad_nacimiento": "Anenecuilco (Morelos)",
+    "pais_nacimiento": "México",
+    "anio_nacimiento": 1879,
+    "anio_fallecimiento": 1919,
+    "corriente_ideologica": ["Agrarismo revolucionario", "Zapatismo"],
+    "partidos": ["Ejército Libertador del Sur"],
+    "evento_destacado": {
+      "titulo": "Proclamación del Plan de Ayala",
+      "anio": 1911,
+      "tipo": "Manifiesto",
+      "descripcion": "Programa de reforma agraria radical bajo el lema 'Tierra y Libertad', durante la Revolución Mexicana."
+    }
+  },
+  {
+    "id": 34,
+    "nombre": "Lázaro Cárdenas del Río",
+    "nacionalidad": "México",
+    "ciudad_nacimiento": "Jiquilpan (Michoacán)",
+    "pais_nacimiento": "México",
+    "anio_nacimiento": 1895,
+    "anio_fallecimiento": 1970,
+    "corriente_ideologica": ["Nacionalismo revolucionario", "Socialismo de Estado"],
+    "partidos": ["Partido Nacional Revolucionario (PNR)", "Partido de la Revolución Mexicana (PRM)"],
+    "evento_destacado": {
+      "titulo": "Expropiación petrolera",
+      "anio": 1938,
+      "tipo": "Acto de gobierno",
+      "descripcion": "Nacionaliza la industria petrolera y crea PEMEX; también acogió a miles de exiliados republicanos españoles."
+    }
+  },
+  {
+    "id": 35,
+    "nombre": "Augusto César Sandino",
+    "nacionalidad": "Nicaragua",
+    "ciudad_nacimiento": "Niquinohomo",
+    "pais_nacimiento": "Nicaragua",
+    "anio_nacimiento": 1895,
+    "anio_fallecimiento": 1934,
+    "corriente_ideologica": ["Antiimperialismo", "Nacionalismo revolucionario"],
+    "partidos": ["Ejército Defensor de la Soberanía Nacional de Nicaragua"],
+    "evento_destacado": {
+      "titulo": "Guerra de guerrillas contra la ocupación estadounidense",
+      "anio": 1927,
+      "tipo": "Guerra",
+      "descripcion": "Encabeza seis años de resistencia armada contra los marines de EE. UU.; fue asesinado en 1934 por la Guardia Nacional de Somoza."
+    }
+  },
+  {
+    "id": 36,
+    "nombre": "Salvador Allende",
+    "nacionalidad": "Chile",
+    "ciudad_nacimiento": "Santiago de Chile",
+    "pais_nacimiento": "Chile",
+    "anio_nacimiento": 1908,
+    "anio_fallecimiento": 1973,
+    "corriente_ideologica": ["Socialismo democrático", "Marxismo"],
+    "partidos": ["Partido Socialista de Chile", "Unidad Popular"],
+    "evento_destacado": {
+      "titulo": "Victoria electoral de la Unidad Popular",
+      "anio": 1970,
+      "tipo": "Elección",
+      "descripcion": "Primer marxista del mundo en llegar al gobierno por elecciones libres; derrocado y muerto en el golpe militar del 11 de septiembre de 1973."
+    }
+  },
+  {
+    "id": 37,
+    "nombre": "Fidel Castro",
+    "nacionalidad": "Cuba",
+    "ciudad_nacimiento": "Birán (Holguín)",
+    "pais_nacimiento": "Cuba",
+    "anio_nacimiento": 1926,
+    "anio_fallecimiento": 2016,
+    "corriente_ideologica": ["Marxismo-leninismo", "Castrismo", "Antiimperialismo"],
+    "partidos": ["Movimiento 26 de Julio", "Partido Comunista de Cuba (PCC)"],
+    "evento_destacado": {
+      "titulo": "Triunfo de la Revolución Cubana",
+      "anio": 1959,
+      "tipo": "Revolución",
+      "descripcion": "La guerrilla de Sierra Maestra derroca la dictadura de Batista el 1 de enero de 1959."
+    }
+  },
+  {
+    "id": 38,
+    "nombre": "Ernesto 'Che' Guevara",
+    "nacionalidad": "Argentina",
+    "ciudad_nacimiento": "Rosario",
+    "pais_nacimiento": "Argentina",
+    "anio_nacimiento": 1928,
+    "anio_fallecimiento": 1967,
+    "corriente_ideologica": ["Marxismo-leninismo", "Guevarismo", "Foquismo"],
+    "partidos": ["Movimiento 26 de Julio", "Partido Unido de la Revolución Socialista de Cuba"],
+    "evento_destacado": {
+      "titulo": "Batalla de Santa Clara",
+      "anio": 1958,
+      "tipo": "Guerra",
+      "descripcion": "Dirige la ofensiva decisiva que precipita la caída de Batista; años después murió ejecutado en Bolivia en 1967."
+    }
+  },
+  {
+    "id": 39,
+    "nombre": "Mao Zedong",
+    "nacionalidad": "China",
+    "ciudad_nacimiento": "Shaoshan (Hunan)",
+    "pais_nacimiento": "China",
+    "anio_nacimiento": 1893,
+    "anio_fallecimiento": 1976,
+    "corriente_ideologica": ["Maoísmo", "Marxismo-leninismo"],
+    "partidos": ["Partido Comunista de China (PCCh)"],
+    "evento_destacado": {
+      "titulo": "Proclamación de la República Popular China",
+      "anio": 1949,
+      "tipo": "Revolución",
+      "descripcion": "Tras la Larga Marcha (1934-1935) y la guerra civil, proclama la RPC en la plaza de Tiananmén el 1 de octubre de 1949."
+    }
+  },
+  {
+    "id": 40,
+    "nombre": "Ho Chi Minh",
+    "nacionalidad": "Vietnam",
+    "ciudad_nacimiento": "Hoàng Trù (Nghệ An)",
+    "pais_nacimiento": "Vietnam",
+    "anio_nacimiento": 1890,
+    "anio_fallecimiento": 1969,
+    "corriente_ideologica": ["Marxismo-leninismo", "Comunismo anticolonial"],
+    "partidos": ["Partido Comunista de Indochina", "Viet Minh", "Partido de los Trabajadores de Vietnam"],
+    "evento_destacado": {
+      "titulo": "Declaración de Independencia de Vietnam",
+      "anio": 1945,
+      "tipo": "Manifiesto",
+      "descripcion": "Proclama en Hanói la República Democrática de Vietnam tras la rendición japonesa, iniciando la guerra de independencia contra Francia."
+    }
+  },
+  {
+    "id": 41,
+    "nombre": "Jawaharlal Nehru",
+    "nacionalidad": "India",
+    "ciudad_nacimiento": "Allahabad",
+    "pais_nacimiento": "India",
+    "anio_nacimiento": 1889,
+    "anio_fallecimiento": 1964,
+    "corriente_ideologica": ["Socialismo democrático", "Laicismo", "No alineamiento"],
+    "partidos": ["Congreso Nacional Indio"],
+    "evento_destacado": {
+      "titulo": "Independencia de la India y discurso 'Tryst with Destiny'",
+      "anio": 1947,
+      "tipo": "Independencia",
+      "descripcion": "Se convierte en el primer primer ministro de la India independiente e impulsa una economía planificada de corte socialista."
+    }
+  },
+  {
+    "id": 42,
+    "nombre": "Nelson Mandela",
+    "nacionalidad": "Sudáfrica",
+    "ciudad_nacimiento": "Mvezo",
+    "pais_nacimiento": "Sudáfrica",
+    "anio_nacimiento": 1918,
+    "anio_fallecimiento": 2013,
+    "corriente_ideologica": ["Socialismo africano", "Antiapartheid"],
+    "partidos": ["Congreso Nacional Africano (ANC)", "Umkhonto we Sizwe"],
+    "evento_destacado": {
+      "titulo": "Juicio de Rivonia y discurso 'Estoy preparado para morir'",
+      "anio": 1964,
+      "tipo": "Juicio",
+      "descripcion": "Condenado a cadena perpetua por su lucha armada contra el apartheid; liberado en 1990, fue presidente desde 1994."
+    }
+  },
+  {
+    "id": 43,
+    "nombre": "Patrice Lumumba",
+    "nacionalidad": "República Democrática del Congo",
+    "ciudad_nacimiento": "Onalua (Kasai)",
+    "pais_nacimiento": "República Democrática del Congo",
+    "anio_nacimiento": 1925,
+    "anio_fallecimiento": 1961,
+    "corriente_ideologica": ["Panafricanismo", "Nacionalismo anticolonial", "Socialismo"],
+    "partidos": ["Movimiento Nacional Congoleño (MNC)"],
+    "evento_destacado": {
+      "titulo": "Discurso de la independencia del Congo",
+      "anio": 1960,
+      "tipo": "Independencia",
+      "descripcion": "Su discurso ante el rey Balduino denunciando el colonialismo belga lo convirtió en símbolo panafricano; fue asesinado siete meses después."
+    }
+  },
+  {
+    "id": 44,
+    "nombre": "Amílcar Cabral",
+    "nacionalidad": "Guinea-Bisáu / Cabo Verde",
+    "ciudad_nacimiento": "Bafatá",
+    "pais_nacimiento": "Guinea-Bisáu",
+    "anio_nacimiento": 1924,
+    "anio_fallecimiento": 1973,
+    "corriente_ideologica": ["Marxismo anticolonial", "Panafricanismo"],
+    "partidos": ["Partido Africano para la Independencia de Guinea y Cabo Verde (PAIGC)"],
+    "evento_destacado": {
+      "titulo": "Fundación del PAIGC",
+      "anio": 1956,
+      "tipo": "Fundación de partido",
+      "descripcion": "Crea el movimiento que lideró la guerra de liberación contra Portugal; fue asesinado meses antes de la independencia."
+    }
+  },
+  {
+    "id": 45,
+    "nombre": "Thomas Sankara",
+    "nacionalidad": "Burkina Faso",
+    "ciudad_nacimiento": "Yako",
+    "pais_nacimiento": "Burkina Faso",
+    "anio_nacimiento": 1949,
+    "anio_fallecimiento": 1987,
+    "corriente_ideologica": ["Marxismo", "Panafricanismo", "Antiimperialismo"],
+    "partidos": ["Consejo Nacional de la Revolución (CNR)"],
+    "evento_destacado": {
+      "titulo": "Revolución de Burkina Faso",
+      "anio": 1983,
+      "tipo": "Revolución",
+      "descripcion": "Llega al poder e impulsa la alfabetización, la vacunación masiva y los derechos de las mujeres; rebautiza el Alto Volta como Burkina Faso."
+    }
+  },
+  {
+    "id": 46,
+    "nombre": "Julius Nyerere",
+    "nacionalidad": "Tanzania",
+    "ciudad_nacimiento": "Butiama",
+    "pais_nacimiento": "Tanzania",
+    "anio_nacimiento": 1922,
+    "anio_fallecimiento": 1999,
+    "corriente_ideologica": ["Socialismo africano (Ujamaa)", "Panafricanismo"],
+    "partidos": ["TANU", "Chama Cha Mapinduzi (CCM)"],
+    "evento_destacado": {
+      "titulo": "Declaración de Arusha",
+      "anio": 1967,
+      "tipo": "Manifiesto",
+      "descripcion": "Define el modelo Ujamaa de socialismo africano basado en la autosuficiencia y la colectivización de las aldeas."
+    }
+  }
+]
